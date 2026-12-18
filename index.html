@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repcastle</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #121118;
+      --surface: #1b1924;
+      --border: #2e2a3c;
+      --text: #f5efe4;
+      --muted: #bcb6a9;
+      --gold: #f7c975;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 1rem;
+      line-height: 1.65;
+      text-size-adjust: 100%;
+    }
+    .wrap {
+      max-width: 68ch;
+      margin: 0 auto;
+      padding: clamp(1.5rem, 5vw, 3rem) clamp(1.25rem, 4vw, 2rem) 3.5rem;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.75rem, 5vw, 2.25rem);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      color: var(--gold);
+    }
+    .lead {
+      margin: 0 0 2rem;
+      color: var(--muted);
+    }
+    .cards {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.9rem;
+    }
+    .cards a {
+      display: block;
+      padding: 1.1rem 1.25rem;
+      min-height: 44px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .cards a:hover,
+    .cards a:focus-visible {
+      border-color: var(--gold);
+      outline: none;
+    }
+    .cards a:focus-visible {
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+    .card-title {
+      display: block;
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: var(--gold);
+      margin-bottom: 0.2rem;
+    }
+    .card-note {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main>
+      <h1>Repcastle</h1>
+      <p class="lead">Repcastle turns bodyweight workouts and daily movement into a growing town and action raids where you fight on the field as the King.</p>
+      <ul class="cards">
+        <li>
+          <a href="privacy.html">
+            <span class="card-title">Privacy Policy</span>
+            <span class="card-note">What stays on your phone, Apple Health, Friends, the camera and your body data.</span>
+          </a>
+        </li>
+      </ul>
+    </main>
+  </div>
+</body>
+</html>
